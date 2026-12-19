@@ -1,0 +1,21 @@
+cff-version: 1.2.0
+message: "Se voce utilizar este guia bibliografico em artigos, aulas ou pesquisas, cite conforme abaixo."
+title: "Awesome Aceleracionismo PT-BR: Guia Bibliografico Aberto das 5 Correntes (1967-2026)"
+version: "1.0.0"
+date-released: "2026-12-19"
+url: "https://aceleracionismo.org/blog/o-que-e-aceleracionismo/"
+repository-code: "https://github.com/nyxmkt/awesome-aceleracionismo-ptbr"
+authors:
+  - family-names: "Moura"
+    given-names: "Denver"
+    affiliation: "NYX Marketing / aceleracionismo.org"
+keywords:
+  - aceleracionismo
+  - e/acc
+  - d/acc
+  - filosofia da tecnologia
+  - inteligencia artificial
+  - Nick Land
+  - Mark Fisher
+  - Nick Srnicek
+license: CC-BY-4.0
