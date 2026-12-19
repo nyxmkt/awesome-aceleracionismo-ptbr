@@ -1,0 +1,46 @@
+{
+  "title": "Awesome Aceleracionismo PT-BR: Guia Bibliográfico Aberto das 5 Correntes (1967–2026)",
+  "upload_type": "publication",
+  "publication_type": "workingpaper",
+  "description": "<p>Bibliografia aberta em língua portuguesa sobre o conceito de aceleracionismo (1967–2026), separando as cinco correntes que disputam o termo: esquerda (L/acc), direita (R/acc), aceleracionismo efetivo (e/acc), aceleracionismo defensivo (d/acc) e uso policial.</p><p>Acervo completo mantido em acesso aberto em <a href=\"https://aceleracionismo.org/blog/o-que-e-aceleracionismo/\">O que é aceleracionismo: significado, 5 correntes e e/acc</a>, acompanhado pelo <a href=\"https://aceleracionismo.org/blog/glossario-do-aceleracionismo/\">glossário de 40 termos</a>, <a href=\"https://aceleracionismo.org/livros/\">biblioteca comentada de 35 livros</a> e <a href=\"https://aceleracionismo.org/autores/\">índice de 44 autores</a> (<a href=\"https://aceleracionismo.org/\">aceleracionismo.org</a>).</p>",
+  "creators": [
+    {
+      "name": "Moura, Denver",
+      "affiliation": "NYX Marketing / aceleracionismo.org"
+    }
+  ],
+  "keywords": [
+    "aceleracionismo",
+    "e/acc",
+    "d/acc",
+    "filosofia da tecnologia",
+    "inteligencia artificial",
+    "Nick Land",
+    "Mark Fisher",
+    "Nick Srnicek"
+  ],
+  "language": "por",
+  "license": "cc-by-4.0",
+  "related_identifiers": [
+    {
+      "identifier": "https://aceleracionismo.org/blog/o-que-e-aceleracionismo/",
+      "relation": "isSupplementTo",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://aceleracionismo.org/blog/glossario-do-aceleracionismo/",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://aceleracionismo.org/livros/",
+      "relation": "references",
+      "scheme": "url"
+    },
+    {
+      "identifier": "https://aceleracionismo.org/autores/",
+      "relation": "references",
+      "scheme": "url"
+    }
+  ]
+}
