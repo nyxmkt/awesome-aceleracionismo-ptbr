@@ -1,0 +1,6 @@
+site_name: Aceleracionismo PT-BR — Guia Bibliográfico Aberto
+site_url: https://aceleracionismo-ptbr.readthedocs.io/
+site_description: Guia bibliográfico aberto em português sobre aceleracionismo, e/acc, d/acc, 5 correntes, 44 autores e 35 livros (aceleracionismo.org).
+docs_dir: docs
+nav:
+  - Guia Completo: index.md
