@@ -13,6 +13,11 @@ Lista curada e aberta de fontes primárias, artigos acadêmicos, livros e guias 
 - **[Biblioteca comentada de 35 livros sobre aceleracionismo e tecnologia](https://aceleracionismo.org/livros/)** — Resumos analíticos de Marx, Deleuze & Guattari, Simondon, Mark Fisher, Nick Land, Nick Srnicek e Shoshana Zuboff.
 - **[Índice de 44 autores e pensadores](https://aceleracionismo.org/autores/)** — Biografias intelectuais e conexões entre filosofia continental, teoria da mídia e Vale do Silício.
 - **[Aceleracionismo de esquerda e de direita: diferenças](https://aceleracionismo.org/blog/aceleracionismo-de-esquerda-e-de-direita/)** — Comparativo direto entre Srnicek/Williams/Fisher e Nick Land.
+- **[e/acc (Aceleracionismo Efetivo): princípios, origem e críticas](https://aceleracionismo.org/blog/e-acc-aceleracionismo-efetivo/)** — Análise da vertente ligada à inteligência artificial, energia e mercados abertos no Vale do Silício.
+- **[Quem são os aceleracionistas: mapa de autores e movimentos](https://aceleracionismo.org/blog/aceleracionistas-quem-sao/)** — Guia panorâmico dos principais pensadores e correntes contemporâneas.
+- **[Nick Land: biografia intelectual, CCRU e textos-chave](https://aceleracionismo.org/autores/nick-land/)** e **[Fanged Noumena (ficha comentada)](https://aceleracionismo.org/livros/fanged-noumena/)** — Introdução organizada à vertente cibernética e crítica de Nick Land.
+- **[Mark Fisher: realismo capitalista e teoria cultural](https://aceleracionismo.org/autores/mark-fisher/)** e **[Capitalismo de Plataforma (Nick Srnicek)](https://aceleracionismo.org/livros/capitalismo-de-plataforma/)** — Leituras centrais da tradição crítica e de esquerda.
+- **[Fragmento sobre as Máquinas (Karl Marx)](https://aceleracionismo.org/blog/marx-fragmento-sobre-as-maquinas/)**, **[Dromologia (Paul Virilio)](https://aceleracionismo.org/blog/dromologia-paul-virilio/)**, **[Realismo Especulativo (Meillassoux e Harman)](https://aceleracionismo.org/blog/realismo-especulativo-meillassoux-harman/)** e **[Ray Kurzweil e a Singularidade](https://aceleracionismo.org/blog/ray-kurzweil-singularidade/)** — Raízes filosóficas e técnicas do debate sobre aceleração.
 
 ---
 
